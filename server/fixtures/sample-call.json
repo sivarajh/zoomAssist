@@ -1,0 +1,12 @@
+[
+  { "speaker": "Sam Rep", "text": "Hi Jane, great to finally connect. How's your week going?", "delayMs": 2000 },
+  { "speaker": "Jane Doe", "text": "Pretty busy honestly. We've been firefighting an SSO rollout.", "delayMs": 4000 },
+  { "speaker": "Sam Rep", "text": "Got it. I saw your team opened a ticket on SSO last week. Want me to loop in solutions?", "delayMs": 4000 },
+  { "speaker": "Jane Doe", "text": "Maybe later. First I want to talk about the regulatory side. With the Clarity Act moving forward, our compliance team is nervous.", "delayMs": 5000 },
+  { "speaker": "Sam Rep", "text": "Understood. What's the specific concern with the Clarity Act?", "delayMs": 4000 },
+  { "speaker": "Jane Doe", "text": "Custody rules for digital assets, mainly. We also saw JPMorgan made a statement on stablecoins recently — do they support the bill?", "delayMs": 5000 },
+  { "speaker": "Sam Rep", "text": "Good question. Let me come back to you on JPMorgan's exact stand.", "delayMs": 4000 },
+  { "speaker": "Jane Doe", "text": "And honestly, our current vendor's pricing feels too expensive for what we use. We're also evaluating Globex.", "delayMs": 5000 },
+  { "speaker": "Sam Rep", "text": "Fair. Let me show you how the Q1 plan handles export volume at your scale.", "delayMs": 4000 },
+  { "speaker": "Jane Doe", "text": "Sure, send that over. We need to decide before end of month.", "delayMs": 4000 }
+]

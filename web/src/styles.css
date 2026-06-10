@@ -1,0 +1,82 @@
+/* Layout-only styles. All colors, spacing scale, and typography come from Salt theme tokens. */
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; height: 100%; }
+body {
+  font-family: "Open Sans", var(--salt-text-fontFamily), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--salt-container-primary-background);
+  color: var(--salt-content-primary-foreground);
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  grid-template-rows: 1fr auto;
+  grid-template-areas: "side main" "panel panel";
+  min-height: 100vh;
+}
+
+.sidebar {
+  grid-area: side;
+  padding: var(--salt-spacing-200);
+  background: var(--salt-container-secondary-background);
+  border-right: var(--salt-separable-borderStyle) var(--salt-separable-tertiary-borderColor);
+  border-width: 0 1px 0 0;
+}
+
+.contact-row {
+  padding: var(--salt-spacing-150) var(--salt-spacing-100);
+  border-radius: var(--salt-shape-borderRadius);
+  cursor: pointer;
+}
+.contact-row:hover { background: var(--salt-actionable-secondary-background-hover); }
+.contact-row.active { background: var(--salt-selectable-cta-background-selected); }
+
+.main {
+  grid-area: main;
+  padding: var(--salt-spacing-300);
+  max-width: 1100px;
+}
+
+.panel {
+  grid-area: panel;
+  padding: var(--salt-spacing-200);
+  display: flex;
+  flex-direction: column;
+  gap: var(--salt-spacing-150);
+  border-top: var(--salt-separable-borderStyle) var(--salt-separable-tertiary-borderColor);
+  border-width: 1px 0 0 0;
+  background: var(--salt-container-secondary-background);
+}
+
+.panel.empty {
+  align-items: center;
+  justify-content: center;
+  min-height: 120px;
+}
+
+.panel-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--salt-spacing-150);
+  align-items: start;
+}
+.panel-row > * { max-height: 360px; overflow-y: auto; }
+@media (max-width: 1100px) { .panel-row { grid-template-columns: 1fr; } }
+
+.insight-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--salt-spacing-50);
+  padding: var(--salt-spacing-100);
+  border-radius: var(--salt-shape-borderRadius);
+  background: var(--salt-container-primary-background);
+}
+.suggestion-item { border-left: 3px solid var(--salt-status-success-borderColor); }
+.alert-item { border-left: 3px solid var(--salt-status-error-borderColor); }
+.research-item { border-left: 3px solid var(--salt-status-info-borderColor); }
+
+.live-pill {
+  background: var(--salt-status-error-background) !important;
+  color: var(--salt-status-error-foreground) !important;
+  font-weight: 600;
+}
